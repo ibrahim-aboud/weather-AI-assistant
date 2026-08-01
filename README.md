@@ -86,3 +86,11 @@ By convention (see `base.txt`), every CSV is expected under `./data/` and every 
 - `random_forest_model.joblib` is loaded at prediction time — regenerate it from `algiers-weather-forecast-RF.ipynb` if it isn't present in your checkout.
 - Chart and report outputs are written to `./charts` and the project root respectively at runtime.
 - `RULES.txt` starts empty aside from the `"NEW ADDED RULES BY YOU"` marker — it's populated at runtime as the agent is corrected. When the user critics the agent for **incorrect behavior** the agent automatically adds the critics as new rules to the `RULES.txt` file.
+- 
+## Contributors
+ 
+This project was built as a course project by:
+- Hamza Arab — [GitHub](https://github.com/jmsB00nd)
+- Lotfi Djoghri — [GitHub](https://github.com/dj-lotfi)
+- Rayane Bouyakoub — [GitHub](https://github.com/rayane-bouyakoub)
+- Ibrahim Aboud — [GitHub](https://github.com/ibrahim-aboud)
