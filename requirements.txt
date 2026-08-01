@@ -1,0 +1,17 @@
+streamlit
+langchain
+langchain-core
+langchain-mistralai
+langchain-google-genai
+langchain-openai
+langchain-experimental
+langgraph
+reportlab
+pandas
+scikit-learn
+joblib
+matplotlib
+python-dotenv
+requests
+pandasai
+pandasai-openai
